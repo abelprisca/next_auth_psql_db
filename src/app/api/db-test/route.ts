@@ -13,6 +13,7 @@ export async function GET() {
   } catch (error) {
     console.error("Database connection error:", error);
 
+    
     return NextResponse.json(
       {
         success: false,
